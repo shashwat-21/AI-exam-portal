@@ -1,0 +1,297 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [ 3 0 R 4 0 R 5 0 R 6 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.0 842.0] /Resources << /Font << /F1 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.0 842.0] /Resources << /Font << /F1 7 0 R >> >> /Contents 9 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.0 842.0] /Resources << /Font << /F1 7 0 R >> >> /Contents 10 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.0 842.0] /Resources << /Font << /F1 7 0 R >> >> /Contents 11 0 R >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Length 4298 >>
+stream
+BT
+/F1 10.5 Tf
+1 0 0 1 0 0 Tm
+1 0 0 1 48.0 778.875 Tm (PROJECT PROPOSAL) Tj
+1 0 0 1 48.0 765.75 Tm (Page 1) Tj
+1 0 0 1 48.0 752.625 Tm (AI Based Examination Portal) Tj
+1 0 0 1 48.0 739.5 Tm (PROJECT AND TEAM INFORMATION) Tj
+1 0 0 1 48.0 726.375 Tm (Project Title) Tj
+1 0 0 1 48.0 713.25 Tm (Student / Team Information) Tj
+1 0 0 1 48.0 700.125 Tm (Team Name:) Tj
+1 0 0 1 48.0 687.0 Tm (Team member 1 \(Team Lead\) Shashwat Singh: 230213918:) Tj
+1 0 0 1 48.0 673.875 Tm (shashwatsingh@gmail.com) Tj
+1 0 0 1 48.0 660.75 Tm (-- 1 of 5 --) Tj
+1 0 0 1 48.0 647.625 Tm (PROJECT PROPOSAL) Tj
+1 0 0 1 48.0 634.5 Tm (Page 2) Tj
+1 0 0 1 48.0 621.375 Tm (Team member 2 Arpit Rawat: 230211037:) Tj
+1 0 0 1 48.0 608.25 Tm (Arpitrawat595@gmail.com) Tj
+1 0 0 1 48.0 595.125 Tm (-- 2 of 5 --) Tj
+1 0 0 1 48.0 582.0 Tm (PROJECT PROPOSAL) Tj
+1 0 0 1 48.0 568.875 Tm (Nowadays, most examinations are shifting from traditional paper-based methods to online systems) Tj
+1 0 0 1 48.0 555.75 Tm (because they save time, reduce paperwork, and provide greater convenience for both teachers and) Tj
+1 0 0 1 48.0 542.625 Tm (students. An online quiz exam portal allows teachers to easily create and manage quizzes, schedule) Tj
+1 0 0 1 48.0 529.5 Tm (exams, and evaluate answers automatically, which reduces manual effort and minimizes errors.) Tj
+1 0 0 1 48.0 516.375 Tm (Students can attempt exams from anywhere using an internet-enabled device, making the process) Tj
+1 0 0 1 48.0 503.25 Tm (more flexible and accessible. Instant result generation and performance analysis help students) Tj
+1 0 0 1 48.0 490.125 Tm (understand their mistakes quickly and improve their learning, while teachers can monitor overall) Tj
+1 0 0 1 48.0 477.0 Tm (performance more effectively.) Tj
+1 0 0 1 48.0 463.875 Tm (Features:) Tj
+1 0 0 1 48.0 450.75 Tm (1. User Authentication and Login) Tj
+1 0 0 1 48.0 437.625 Tm (2. Exam Scheduling) Tj
+1 0 0 1 48.0 424.5 Tm (3. Motion Detection) Tj
+1 0 0 1 48.0 411.375 Tm (4. Tab Switching Detection) Tj
+1 0 0 1 48.0 398.25 Tm (5. Screen Recording During Exam) Tj
+1 0 0 1 48.0 385.125 Tm (Currently, many institutes use tools like Google Forms or Moodle to conduct online quizzes and) Tj
+1 0 0 1 48.0 372.0 Tm (exams, but these platforms are often either too simple or too complicated for effective exam) Tj
+1 0 0 1 48.0 358.875 Tm (management. While they support basic assessments, they do not always provide important features) Tj
+1 0 0 1 48.0 345.75 Tm (such as proper timers, secure login systems, question randomization, or detailed performance) Tj
+1 0 0 1 48.0 332.625 Tm (tracking in an easy and organized way. As a result, teachers may face difficulties in managing exams) Tj
+1 0 0 1 48.0 319.5 Tm (smoothly, and students may not get a consistent exam experience. Therefore, a dedicated online quiz) Tj
+1 0 0 1 48.0 306.375 Tm (exam portal is needed to provide a balanced solution that is simple to use, secure, and specifically) Tj
+1 0 0 1 48.0 293.25 Tm (Project Goals: The main goal of this project is to develop a user-friendly online quiz exam portal) Tj
+1 0 0 1 48.0 280.125 Tm (that allows students to attempt quizzes easily from anywhere. The system will provide a secure login) Tj
+1 0 0 1 48.0 267.0 Tm (for the admin or teacher to create, update, and delete quiz questions efficiently. It will include a) Tj
+1 0 0 1 48.0 253.875 Tm (timer for each exam to ensure proper time management and maintain fairness during assessments.) Tj
+1 0 0 1 48.0 240.75 Tm (Another important objective is to display instant results with scores immediately after submission,) Tj
+1 0 0 1 48.0 227.625 Tm (helping students quickly understand their performance while reducing manual evaluation work for) Tj
+1 0 0 1 48.0 214.5 Tm (teachers.) Tj
+1 0 0 1 48.0 201.375 Tm (Milestones:) Tj
+1 0 0 1 48.0 188.25 Tm (1.) Tj
+1 0 0 1 48.0 175.125 Tm (2.) Tj
+1 0 0 1 48.0 162.0 Tm (3.) Tj
+1 0 0 1 48.0 148.875 Tm (4.) Tj
+1 0 0 1 48.0 135.75 Tm (Design the frontend \(HTML, CSS\).) Tj
+1 0 0 1 48.0 122.625 Tm (Connect with backend \(Python/Node + Database\).) Tj
+1 0 0 1 48.0 109.5 Tm (Add login and quiz-taking features.) Tj
+1 0 0 1 48.0 96.375 Tm (Implement timer and auto-submit function.) Tj
+1 0 0 1 48.0 83.25 Tm (Page 4) Tj
+1 0 0 1 48.0 70.125 Tm (PROPOSAL DESCRIPTION) Tj
+1 0 0 1 48.0 57.0 Tm (Motivation) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Length 4483 >>
+stream
+BT
+/F1 10.5 Tf
+1 0 0 1 0 0 Tm
+1 0 0 1 48.0 778.875 Tm (State of the Art / Current solution) Tj
+1 0 0 1 48.0 765.75 Tm (Project Goals and Milestones) Tj
+1 0 0 1 48.0 752.625 Tm (-- 3 of 5 --) Tj
+1 0 0 1 48.0 739.5 Tm (PROJECT PROPOSAL) Tj
+1 0 0 1 48.0 726.375 Tm (Page 5) Tj
+1 0 0 1 48.0 713.25 Tm (Frontend: HTML, CSS, and JavaScript will be used to design a clean, responsive, and user-friendly) Tj
+1 0 0 1 48.0 700.125 Tm (interface for students and administrators.) Tj
+1 0 0 1 48.0 687.0 Tm (Backend: Node.js will handle the application logic, authentication, quiz management, and API) Tj
+1 0 0 1 48.0 673.875 Tm (development.) Tj
+1 0 0 1 48.0 660.75 Tm (Database: MySQL or SQLite will be used to securely store user information, quiz questions, and exam) Tj
+1 0 0 1 48.0 647.625 Tm (results.) Tj
+1 0 0 1 48.0 634.5 Tm (Core Features: The system will include a secure login system, timer-based exams, randomized questions,) Tj
+1 0 0 1 48.0 621.375 Tm (automatic grading, and instant result display.) Tj
+1 0 0 1 48.0 608.25 Tm (Database) Tj
+1 0 0 1 48.0 595.125 Tm (MySQL) Tj
+1 0 0 1 48.0 582.0 Tm (Backend) Tj
+1 0 0 1 48.0 568.875 Tm (Node.js) Tj
+1 0 0 1 48.0 555.75 Tm (Frontend) Tj
+1 0 0 1 48.0 542.625 Tm (Html) Tj
+1 0 0 1 48.0 529.5 Tm (CSS) Tj
+1 0 0 1 48.0 516.375 Tm (Javascript) Tj
+1 0 0 1 48.0 503.25 Tm (User Input) Tj
+1 0 0 1 48.0 490.125 Tm (\(Student/Teacher\)) Tj
+1 0 0 1 48.0 477.0 Tm (Project Approach) Tj
+1 0 0 1 48.0 463.875 Tm (System Architecture \(High Level Diagram\)) Tj
+1 0 0 1 48.0 450.75 Tm (-- 4 of 5 --) Tj
+1 0 0 1 48.0 437.625 Tm (PROJECT PROPOSAL) Tj
+1 0 0 1 48.0 424.5 Tm (Page 6) Tj
+1 0 0 1 48.0 411.375 Tm (1.A fully functional Online Quiz Exam Portal that allows students to attempt quizzes online in a simple) Tj
+1 0 0 1 48.0 398.25 Tm (and user-friendly environment.) Tj
+1 0 0 1 48.0 385.125 Tm (2. A secure login system for admin/teacher and students to ensure authorized access.) Tj
+1 0 0 1 48.0 372.0 Tm (3. An admin panel for creating, updating, and deleting quiz questions and managing exams.) Tj
+1 0 0 1 48.0 358.875 Tm (4.Timer-based examination system with auto-submit functionality.) Tj
+1 0 0 1 48.0 345.75 Tm (5. Automatic evaluation and instant result display after quiz submission.) Tj
+1 0 0 1 48.0 332.625 Tm (6. Database integration for secure storage of users, questions, and results.) Tj
+1 0 0 1 48.0 319.5 Tm (7. A responsive and easy-to-use frontend interface.) Tj
+1 0 0 1 48.0 306.375 Tm (8. Tested and error-free system ensuring smooth performance.) Tj
+1 0 0 1 48.0 293.25 Tm (9. Complete project documentation including system design, architecture, and user guide.) Tj
+1 0 0 1 48.0 280.125 Tm (10. A deployable web-based application ready for practical use and future enhancements.) Tj
+1 0 0 1 48.0 267.0 Tm (1. All users \(students and admin/teachers\) have access to a stable internet connection and a device such) Tj
+1 0 0 1 48.0 253.875 Tm (as a laptop, desktop, or smartphone.) Tj
+1 0 0 1 48.0 240.75 Tm (2. Users have basic knowledge of how to use a web browser and navigate an online platform.) Tj
+1 0 0 1 48.0 227.625 Tm (3. Each user will have unique login credentials to access the system securely.) Tj
+1 0 0 1 48.0 214.5 Tm (4. The database server will function properly without major downtime during exams.) Tj
+1 0 0 1 48.0 201.375 Tm (5. The system will primarily support objective-type questions \(e.g., multiple choice questions\) for) Tj
+1 0 0 1 48.0 188.25 Tm (automatic grading.) Tj
+1 0 0 1 48.0 175.125 Tm (6. The number of users accessing the system at the same time will be within manageable limits.) Tj
+1 0 0 1 48.0 162.0 Tm (7. Proper data backup and security measures will be implemented to prevent data loss.) Tj
+1 0 0 1 48.0 148.875 Tm (8. The system will be used in a controlled academic environment with ethical usage by students and) Tj
+1 0 0 1 48.0 135.75 Tm (administrators.) Tj
+1 0 0 1 48.0 122.625 Tm (1. World Wide Web Consortium \(W3C\). \(2023\). HTML, CSS, and Web Standards Documentation.) Tj
+1 0 0 1 48.0 109.5 Tm (Available at: https://www.w3.org) Tj
+1 0 0 1 48.0 96.375 Tm (2. Node.js Foundation. \(2023\). Node.js Official Documentation. Available at: https://nodejs.org.) Tj
+1 0 0 1 48.0 83.25 Tm (3. MySQL Documentation Team. \(2023\). MySQL Reference Manual. Oracle Corporation. Available at:) Tj
+1 0 0 1 48.0 70.125 Tm (https://dev.mysql.com/doc/) Tj
+1 0 0 1 48.0 57.0 Tm (4. Mozilla Developer Network \(MDN\). \(2023\). HTML, CSS, and JavaScript Documentation. Available) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 4782 >>
+stream
+BT
+/F1 10.5 Tf
+1 0 0 1 0 0 Tm
+1 0 0 1 48.0 778.875 Tm (at: https://developer.mozilla.org) Tj
+1 0 0 1 48.0 765.75 Tm (Project Outcome / Deliverables) Tj
+1 0 0 1 48.0 752.625 Tm (Assumptions) Tj
+1 0 0 1 48.0 739.5 Tm (References) Tj
+1 0 0 1 48.0 726.375 Tm (-- 5 of 5 --) Tj
+1 0 0 1 48.0 713.25 Tm () Tj
+1 0 0 1 48.0 700.125 Tm (-----------------------------------------------------------------------) Tj
+1 0 0 1 48.0 687.0 Tm (ADDITIONAL SECTIONS \(INSPIRED BY CD-VI-T058, KEPT FS CONTENT ABOVE\)) Tj
+1 0 0 1 48.0 673.875 Tm (-----------------------------------------------------------------------) Tj
+1 0 0 1 48.0 660.75 Tm () Tj
+1 0 0 1 48.0 647.625 Tm (Project Abstract) Tj
+1 0 0 1 48.0 634.5 Tm (The project implements an "AI Based Examination Portal" as a secure full-stack online quiz examination system.) Tj
+1 0 0 1 48.0 621.375 Tm (Authenticated teacher/admin users can create exams and define multiple-choice questions. Students can start an exam from) Tj
+1 0 0 1 48.0 608.25 Tm (the student dashboard, attempt questions in a randomized order, and complete the exam within a fixed timer window with) Tj
+1 0 0 1 48.0 595.125 Tm (automatic submission when time expires.) Tj
+1 0 0 1 48.0 582.0 Tm (On submission, the backend evaluates answers instantly, computes the score, and stores results in a persistent SQLite) Tj
+1 0 0 1 48.0 568.875 Tm (database. Additionally, the system records basic proctoring signals during the attempt, including tab-switch counts,) Tj
+1 0 0 1 48.0 555.75 Tm (browser-level motion/anomaly event counters, and a screen-recording permission/flag derived from the browser capture API.) Tj
+1 0 0 1 48.0 542.625 Tm () Tj
+1 0 0 1 48.0 529.5 Tm (Updated Project Approach and Tasks Completed) Tj
+1 0 0 1 48.0 516.375 Tm (Tasks Completed:) Tj
+1 0 0 1 48.0 503.25 Tm (Backend \(Node.js + Express\) APIs and authentication:) Tj
+1 0 0 1 48.0 490.125 Tm (JWT-based authentication with `teacher` and `student` roles.) Tj
+1 0 0 1 48.0 477.0 Tm (Password hashing using bcrypt during registration.) Tj
+1 0 0 1 48.0 463.875 Tm (Endpoints implemented for:) Tj
+1 0 0 1 48.0 450.75 Tm (Registration/login \(`/api/auth/register`, `/api/auth/login`\)) Tj
+1 0 0 1 48.0 437.625 Tm (Listing exams \(`/api/exams`\)) Tj
+1 0 0 1 48.0 424.5 Tm (Teacher exam creation with questions \(`/api/exams`\)) Tj
+1 0 0 1 48.0 411.375 Tm (Fetching exam questions \(randomized per attempt\) \(`/api/exams/:id/questions`\)) Tj
+1 0 0 1 48.0 398.25 Tm (Student submission and scoring \(`/api/exams/:id/submit`\)) Tj
+1 0 0 1 48.0 385.125 Tm (Student result history \(`/api/results/me`\)) Tj
+1 0 0 1 48.0 372.0 Tm (Teacher exam submission results \(`/api/results/exam/:examId`\)) Tj
+1 0 0 1 48.0 358.875 Tm (Database \(SQLite\) design and integration:) Tj
+1 0 0 1 48.0 345.75 Tm (SQLite schema implemented with tables: `users`, `exams`, `questions`, `submissions`, `submission_answers`.) Tj
+1 0 0 1 48.0 332.625 Tm (WAL journal mode enabled for better write performance.) Tj
+1 0 0 1 48.0 319.5 Tm (Server persists each submission along with:) Tj
+1 0 0 1 48.0 306.375 Tm (`score`, `total`) Tj
+1 0 0 1 48.0 293.25 Tm (`tab_switch_count`, `motion_events`) Tj
+1 0 0 1 48.0 280.125 Tm (`screen_recording_enabled`) Tj
+1 0 0 1 48.0 267.0 Tm (Teacher panel workflow \(Frontend + Backend integration\):) Tj
+1 0 0 1 48.0 253.875 Tm (Create an exam with duration \(minutes\) and optional scheduled datetime.) Tj
+1 0 0 1 48.0 240.75 Tm (Add multiple-choice questions with a selected correct option.) Tj
+1 0 0 1 48.0 227.625 Tm (View student submissions and proctoring counters for a chosen exam.) Tj
+1 0 0 1 48.0 214.5 Tm (Student exam workflow \(Frontend + Backend integration\):) Tj
+1 0 0 1 48.0 201.375 Tm (View available exams and start a selected exam.) Tj
+1 0 0 1 48.0 188.25 Tm (Render questions using randomized order provided by the backend.) Tj
+1 0 0 1 48.0 175.125 Tm (Timer-based exam flow with live countdown and auto-submit when time reaches zero.) Tj
+1 0 0 1 48.0 162.0 Tm (Capture proctoring signals during the attempt:) Tj
+1 0 0 1 48.0 148.875 Tm (Tab switching: incremented on browser `visibilitychange` when tab becomes hidden.) Tj
+1 0 0 1 48.0 135.75 Tm (Motion/anomaly counter: approximated using short-interval mouse-move bursts.) Tj
+1 0 0 1 48.0 122.625 Tm (Screen recording flag: determined by requesting capture via browser `getDisplayMedia`) Tj
+1 0 0 1 48.0 109.5 Tm (      \(success sets `screen_recording_enabled = true` and the track is immediately stopped\).) Tj
+1 0 0 1 48.0 96.375 Tm (Evaluation and instant results:) Tj
+1 0 0 1 48.0 83.25 Tm (Server-side grading compares selected options with `correct_option` stored in `questions`.) Tj
+1 0 0 1 48.0 70.125 Tm (Instant score + percentage returned after submission and displayed in the UI.) Tj
+1 0 0 1 48.0 57.0 Tm () Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Length 5269 >>
+stream
+BT
+/F1 10.5 Tf
+1 0 0 1 0 0 Tm
+1 0 0 1 48.0 778.875 Tm (Challenges / Roadblocks) Tj
+1 0 0 1 48.0 765.75 Tm (Browser-based proctoring constraints:) Tj
+1 0 0 1 48.0 752.625 Tm (The motion/anomaly signal is a heuristic counter based on mouse-move bursts; it is not a true computer-vision detector.) Tj
+1 0 0 1 48.0 739.5 Tm (Tab-switch detection is based on `document.visibilitychange`, so it reflects visibility changes rather than physical proctoring.) Tj
+1 0 0 1 48.0 726.375 Tm (Screen recording detection depends on browser permission behavior; success/failure is captured as a flag, not as verified recording activity.) Tj
+1 0 0 1 48.0 713.25 Tm (Exam timing trust model:) Tj
+1 0 0 1 48.0 700.125 Tm (The timer and auto-submit are triggered on the client; server-side enforcement of the attempt window is not yet implemented.) Tj
+1 0 0 1 48.0 687.0 Tm (Security hardening:) Tj
+1 0 0 1 48.0 673.875 Tm (A production-ready deployment needs a stronger `JWT_SECRET` configuration and additional rate limiting / session protections.) Tj
+1 0 0 1 48.0 660.75 Tm () Tj
+1 0 0 1 48.0 647.625 Tm (Future Scope) Tj
+1 0 0 1 48.0 634.5 Tm (Stronger proctoring:) Tj
+1 0 0 1 48.0 621.375 Tm (Add webcam-based detection and server-side analysis \(computer vision\) where system permissions allow.) Tj
+1 0 0 1 48.0 608.25 Tm (Introduce stricter session policies \(e.g., full-screen enforcement, idle/away detection, device/session binding\).) Tj
+1 0 0 1 48.0 595.125 Tm (Server-side exam enforcement:) Tj
+1 0 0 1 48.0 582.0 Tm (Enforce attempt start/end times on the backend using exam sessions to reduce client-side tampering risks.) Tj
+1 0 0 1 48.0 568.875 Tm (Question system enhancements:) Tj
+1 0 0 1 48.0 555.75 Tm (Add question pools, difficulty levels, and adaptive randomization across multiple attempts.) Tj
+1 0 0 1 48.0 542.625 Tm (Teacher analytics and reporting:) Tj
+1 0 0 1 48.0 529.5 Tm (Add dashboards for aggregate performance \(average score, attempt count, topic/question-wise accuracy\).) Tj
+1 0 0 1 48.0 516.375 Tm (UX improvements:) Tj
+1 0 0 1 48.0 503.25 Tm (Continue enhancing UI interactions \(accessibility, charts, richer dashboards\) while keeping the current responsive design.) Tj
+1 0 0 1 48.0 490.125 Tm () Tj
+1 0 0 1 48.0 477.0 Tm (Testing and Validation Status \(Phase-1 Manual Validation\)) Tj
+1 0 0 1 48.0 463.875 Tm (Feature implementation status \(code-complete; runtime smoke testing recommended\):) Tj
+1 0 0 1 48.0 450.75 Tm (Authentication \(Login/Register\): Implemented \(JWT + bcrypt\).) Tj
+1 0 0 1 48.0 437.625 Tm (Exam creation \(Teacher\): Implemented \(exam creation + multiple-choice insertion in DB\).) Tj
+1 0 0 1 48.0 424.5 Tm (Exam taking \(Student\): Implemented \(timer, randomized questions, manual/auto-submit UI flow\).) Tj
+1 0 0 1 48.0 411.375 Tm (Evaluation & results: Implemented \(server-side grading + instant results display\).) Tj
+1 0 0 1 48.0 398.25 Tm (Proctoring signals: Implemented and stored \(tab_switch_count, motion_events, screen_recording_enabled\).) Tj
+1 0 0 1 48.0 385.125 Tm (UI interactivity: Implemented \(dark mode toggle, toast notifications, search filters, progress bar\).) Tj
+1 0 0 1 48.0 372.0 Tm (Note: In this environment, Node/npm execution was not available to run live browser/manual tests; verification should be done by running the server locally and conducting a full end-to-end attempt.) Tj
+1 0 0 1 48.0 358.875 Tm () Tj
+1 0 0 1 48.0 345.75 Tm (Codebase Information) Tj
+1 0 0 1 48.0 332.625 Tm (Project location: `ai-exam-portal` \(frontend in `public/`, backend in `server.js`\)) Tj
+1 0 0 1 48.0 319.5 Tm (Main modules:) Tj
+1 0 0 1 48.0 306.375 Tm (Frontend UI: `public/index.html`, `public/styles.css`, `public/script.js` \(teacher/student screens, timer UI, toasts, proctoring counters display\)) Tj
+1 0 0 1 48.0 293.25 Tm (Backend API: `server.js` \(auth, exam/question management, submission scoring, results endpoints\)) Tj
+1 0 0 1 48.0 280.125 Tm (Database: `db.js` with SQLite tables \(`exam_portal.db`\)) Tj
+1 0 0 1 48.0 267.0 Tm (Repository Link: \(Add your repo link here\)) Tj
+1 0 0 1 48.0 253.875 Tm () Tj
+1 0 0 1 48.0 240.75 Tm (Deliverables Progress \(Module-wise\)) Tj
+1 0 0 1 48.0 227.625 Tm (Online Quiz Exam Portal: Implemented \(teacher creation + student attempt + instant results\).) Tj
+1 0 0 1 48.0 214.5 Tm (Secure Login System: Implemented \(JWT auth for `teacher` and `student`, bcrypt password hashing\).) Tj
+1 0 0 1 48.0 201.375 Tm (Admin Panel for Quiz Management: Implemented \(exam creation with MCQs + viewing results and proctoring counters\).) Tj
+1 0 0 1 48.0 188.25 Tm (Timer-based Exam + Auto-submit: Implemented \(client timer countdown + auto-submit on zero\).) Tj
+1 0 0 1 48.0 175.125 Tm (Automatic Evaluation + Instant Result Display: Implemented \(server-side grading and percentage computation\).) Tj
+1 0 0 1 48.0 162.0 Tm (Database Integration: Implemented \(SQLite persistence for submissions and selected answers\).) Tj
+1 0 0 1 48.0 148.875 Tm (Responsive Frontend Interface: Implemented \(modern UI, dark mode toggle, search filters, progress bar, toast notifications\).) Tj
+1 0 0 1 48.0 135.75 Tm (Project Documentation: Started/Updated \(this proposal update + `README.md` with setup and demo credentials\).) Tj
+1 0 0 1 48.0 122.625 Tm () Tj
+ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000141 00000 n 
+0000000271 00000 n 
+0000000401 00000 n 
+0000000532 00000 n 
+0000000663 00000 n 
+0000000733 00000 n 
+0000005083 00000 n 
+0000009618 00000 n 
+0000014453 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+19775
+%%EOF
